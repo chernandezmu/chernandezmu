@@ -1,136 +1,31 @@
 <div align="center">
 
-<img src="./banner.svg" width="100%" alt="Carlos Hernández - HardCoreJerry"/>
-
-<a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=800&color=A78BFA&center=true&vCenter=true&width=600&lines=Desarrollador+de+scripts+para+FiveM+%F0%9F%8E%AE;Construyendo+Platify+%F0%9F%9A%80;Investigando+BCI+%2B+videojuegos+%F0%9F%A7%A0;Dise%C3%B1o+%2B+c%C3%B3digo+%3D+experiencias" alt="Typing SVG" />
-</a>
+<img src="./assets/holo-card.svg" alt="Carlos Hernández — Diseño · UX/UI · Contenido · Marketing digital" width="100%"/>
 
 <br/>
 
-<img src="https://img.shields.io/badge/Universidad%20El%20Bosque-Estudiante-7c3aed?style=for-the-badge&logo=bookstack&logoColor=white"/>
-<img src="https://img.shields.io/badge/Bogot%C3%A1-Colombia-f59e0b?style=for-the-badge&logo=googlemaps&logoColor=white"/>
-<img src="https://komarev.com/ghpvc/?username=chernandezmu&style=for-the-badge&color=7c3aed&label=VISITAS"/>
+<a href="https://chernandez.vercel.app"><img src="https://img.shields.io/badge/Portafolio-chernandez.vercel.app-a78bfa?style=for-the-badge&logo=vercel&logoColor=white" alt="Portafolio"/></a>
+<a href="https://linkedin.com/in/chernandezmu"><img src="https://img.shields.io/badge/LinkedIn-chernandezmu-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
 
 </div>
 
----
+### 👾 Sobre mí
 
-## 👋 Sobre mí
+Estudiante en la **Universidad El Bosque** y creativo multidisciplinar. Trabajo en cuatro frentes: **diseño**, **desarrollo UX/UI**, **creación de contenido** y **marketing digital**.
 
-```lua
-local carlos = {
-    nombre     = "Carlos David Hernández Mutis",
-    alias      = "HardCoreJerry",
-    estudia    = "Universidad El Bosque",
-    trabaja_en = "Platify 🚀",
-    construye  = { "Scripts para FiveM", "Herramientas para gamers", "Interfaces BCI" },
-    disfruta   = { "Videojuegos", "Diseño gráfico", "Edición de video" },
-    lema       = "Si se puede jugar, se puede programar."
-}
-```
+- 🧩 Creé **Achievements for VS Code**, una extensión que añade logros mientras programas
+- 🎮 Desarrollo scripts para FiveM bajo **Hardcore Studio**
+- 🧠 Investigo interfaces cerebro-computador (EEG) aplicadas a videojuegos
 
-- 🚀 Trabajo en **Platify**, una app que unifica todas tus plataformas de videojuegos en un solo lugar: progreso, logros y horas jugadas.
-- 🎮 Desarrollo **scripts para servidores de FiveM** (frameworks QBCore, ESX, Qbox y standalone).
-- 🧠 Lidero un **semillero de investigación** para controlar videojuegos con la mente usando sensores **EEG Emotiv**.
-- 🎨 Me apasionan el **diseño gráfico**, la **edición de video** y el contenido digital.
-- 📖 Mi sueño: crear un **videojuego narrativo con más de 20 finales**.
+### 🛠️ Herramientas
 
----
+<p>
+  <img src="https://skillicons.dev/icons?i=figma,html,css,js,ts,react,nextjs,vscode,lua,git,github,vercel&perline=12" alt="Herramientas"/>
+</p>
 
-## 🛠️ Tecnologías y herramientas
+### 📊 Stats
 
 <div align="center">
-
-**Lenguajes & Frameworks**
-
-<img src="https://skillicons.dev/icons?i=lua,js,ts,py,html,css,vue,nodejs&perline=8" />
-
-**Diseño, video & herramientas**
-
-<img src="https://skillicons.dev/icons?i=figma,ps,ai,pr,git,github,vscode,discord&perline=8" />
-
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=chernandezmu&show_icons=true&hide_border=true&bg_color=140f2e&title_color=ff6ec7&icon_color=7afcff&text_color=d8d4ff" alt="GitHub stats"/>
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=chernandezmu&layout=compact&hide_border=true&bg_color=140f2e&title_color=ff6ec7&text_color=d8d4ff" alt="Lenguajes"/>
 </div>
-
----
-
-## 🚧 Proyectos destacados
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-### 🚀 Platify
-Plataforma que reúne todas tus cuentas de juego en un solo lugar: logros, progreso, horas jugadas y última sesión de cada título.
-
-`Startup` `Gaming` `Integraciones`
-
-</td>
-<td width="50%" valign="top">
-
-### 🧠 BCI Game Control
-Framework de investigación para controlar cualquier videojuego con actividad cerebral (Emotiv EEG), con autoconfiguración de controles y cámara por sensores de movimiento.
-
-`Investigación` `EEG` `Python`
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### 🏁 HCS_RaceHub
-Sistema de carreras para FiveM con gestión de eventos y experiencia de competición dentro del servidor.
-
-`FiveM` `Lua` `NUI`
-
-</td>
-<td width="50%" valign="top">
-
-### 🔧 Mechanic System
-Script de talleres mecánicos para FiveM: crea talleres en caliente sin tocar código, gestiona precios, crafteo e instalación de piezas.
-
-`FiveM` `Lua` `Tebex`
-
-</td>
-</tr>
-<tr>
-<td colspan="2" valign="top">
-
-### 🧟 Zombie Apocalypse *(en desarrollo)*
-Apocalipsis zombie completo para FiveM: panel admin, airdrops, safe zones, jefes, zonas de radiación, mutaciones y loot configurable. UI en Vue.
-
-`FiveM` `Lua` `Vue` `QBCore · ESX · Qbox · Standalone`
-
-</td>
-</tr>
-</table>
-
----
-
-## 📊 Estadísticas
-
-<div align="center">
-
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=chernandezmu&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0f0c29&title_color=a78bfa&icon_color=a78bfa&text_color=e5e7eb&count_private=true"/>
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=chernandezmu&layout=compact&theme=tokyonight&hide_border=true&bg_color=0f0c29&title_color=a78bfa&text_color=e5e7eb&langs_count=6"/>
-
-<img width="80%" src="https://streak-stats.demolab.com?user=chernandezmu&theme=tokyonight&hide_border=true&background=0f0c29&ring=a78bfa&fire=f59e0b&currStreakLabel=a78bfa"/>
-
-<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=chernandezmu&bg_color=0f0c29&color=a78bfa&line=7c3aed&point=f59e0b&area=true&hide_border=true"/>
-
-</div>
-
----
-
-## 🤝 Conecta conmigo
-
-<div align="center">
-
-<a href="mailto:carloshenan30@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/></a>
-<a href="https://chernandez.vercel.app"><img src="https://img.shields.io/badge/Portafolio-7c3aed?style=for-the-badge&logo=About.me&logoColor=white"/></a>
-<a href="https://hardcorestudio.tebex.io"><img src="https://img.shields.io/badge/Tienda%20Tebex-00B2FF?style=for-the-badge&logo=shopify&logoColor=white"/></a>
-<a href="https://discord.com/users/438724732049948672"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white"/></a>
-
-</div>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:24243e,50:302b63,100:0f0c29&height=120&section=footer" width="100%"/>
