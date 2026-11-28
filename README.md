@@ -1,6 +1,6 @@
-<a href="https://chernandez.vercel.app"><img src="./assets/hero.svg" alt="Carlos Hernández — desarrollo · diseño · contenido · marketing. Bogotá, CO." width="100%"/></a>
+<a href="https://chernandez.vercel.app"><img src="./hero.svg" alt="Carlos Hernández — desarrollo · diseño · contenido · marketing. Bogotá, CO." width="100%"/></a>
 
-<img src="./assets/stats.svg" alt="04+ años creando · 16 casos publicados · B2 inglés certificado" width="100%"/>
+<img src="./stats.svg" alt="04+ años creando · 16 casos publicados · B2 inglés certificado" width="100%"/>
 
 ### `00 ·` Sobre mí
 
@@ -29,7 +29,7 @@ Desarrollo, diseño y cuento historias con contenido. Estudio en la **Universida
   <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=chernandezmu&layout=compact&hide_border=true&bg_color=101113&title_color=ff2b2b&text_color=ecebe7" alt="Lenguajes"/>
 </p>
 
-<a href="https://linkedin.com/in/chernandezmu"><img src="./assets/contact.svg" alt="Hablemos, ya." width="100%"/></a>
+<a href="https://linkedin.com/in/chernandezmu"><img src="./contact.svg" alt="Hablemos, ya." width="100%"/></a>
 
 <p>
   <a href="https://chernandez.vercel.app"><img src="https://img.shields.io/badge/portafolio-101113?style=flat-square&logo=vercel&logoColor=ecebe7" alt="Portafolio"/></a>
