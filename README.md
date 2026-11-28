@@ -1,6 +1,6 @@
 <a href="https://chernandez.vercel.app"><img src="./hero.svg" alt="Carlos Hernández — desarrollo · diseño · contenido · marketing. Bogotá, CO." width="100%"/></a>
 
-<img src="./stats.svg" alt="04+ años creando · 16 casos publicados · B2 inglés certificado" width="100%"/>
+<a href="https://chernandez.vercel.app"><img src="./stats.svg" alt="04+ años creando · 16 casos publicados · B2 inglés certificado" width="100%"/></a>
 
 ### `00 ·` Sobre mí
 
