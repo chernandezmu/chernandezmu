@@ -1,4 +1,4 @@
-<div align="center"> <img src="./assets/holo-card.svg" alt="Carlos Hernández — Diseño · UX/UI · Contenido · Marketing digital" width="100%"/> <br/>
+<div align="center"> <img src="./holo-card.svg" alt="Carlos Hernández — Diseño · UX/UI · Contenido · Marketing digital" width="100%"/> <br/>
 
 <a href="https://chernandez.vercel.app"><img src="https://img.shields.io/badge/Portafolio-chernandez.vercel.app-a78bfa?style=for-the-badge&logo=vercel&logoColor=white" alt="Portafolio"/></a> <a href="https://linkedin.com/in/chernandezmu"><img src="https://img.shields.io/badge/LinkedIn-chernandezmu-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
 
