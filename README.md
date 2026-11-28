@@ -7,10 +7,10 @@
 <a href="https://chernandez.vercel.app"><img src="./assets/projects.svg" alt="Proyectos: Achievements for VS Code, Junto, Platify, Hardcore Studio." width="100%"/></a>
 
 <p align="right">
-  <a href="https://marketplace.visualstudio.com/search?term=HardC0reJerry&target=VSCode"><code>01 · achievements ↗</code></a>&nbsp;
-  <a href="https://chernandezmu.github.io/proyecto_junto/"><code>02 · junto ↗</code></a>&nbsp;
-  <a href="https://platify-theta.vercel.app"><code>03 · platify ↗</code></a>&nbsp;
-  <a href="https://hardcorestudio.tebex.io"><code>04 · hardcore studio ↗</code></a>
+  <a href="https://marketplace.visualstudio.com/search?term=HardC0reJerry&target=VSCode"><img src="https://img.shields.io/badge/01-achievements%20%E2%86%97-1a1b1e?style=flat-square&labelColor=ff2b2b" alt="01 · achievements"/></a>
+  <a href="https://chernandezmu.github.io/proyecto_junto/"><img src="https://img.shields.io/badge/02-junto%20%E2%86%97-1a1b1e?style=flat-square&labelColor=ff2b2b" alt="02 · junto"/></a>
+  <a href="https://platify-theta.vercel.app"><img src="https://img.shields.io/badge/03-platify%20%E2%86%97-1a1b1e?style=flat-square&labelColor=ff2b2b" alt="03 · platify"/></a>
+  <a href="https://hardcorestudio.tebex.io"><img src="https://img.shields.io/badge/04-hardcore%20studio%20%E2%86%97-1a1b1e?style=flat-square&labelColor=ff2b2b" alt="04 · hardcore studio"/></a>
 </p>
 
 <img src="./assets/stack.svg" alt="Stack: TypeScript, JavaScript, React, Next.js, Expo, Lua, SQL, Git, Figma, HTML, CSS, Premiere, ffmpeg, Python." width="100%"/>
@@ -27,7 +27,7 @@
 </p>
 
 <p align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=chernandezmu&bg_color=101113&color=ecebe79e&line=ff2b2b&point=ecebe7&area=true&area_color=ff2b2b&hide_border=true&radius=14&title_color=ecebe7&custom_title=contribuciones%20%C2%B7%20%C3%BAltimos%2030%20d%C3%ADas" alt="Gráfica de contribuciones"/>
+  <img width="100%" src="https://raw.githubusercontent.com/chernandezmu/chernandezmu/output/snake.svg" alt="Serpiente comiéndose mis contribuciones"/>
 </p>
 
 <a href="https://linkedin.com/in/chernandezmu"><img src="./assets/contact.svg" alt="Hablemos, ya." width="100%"/></a>
