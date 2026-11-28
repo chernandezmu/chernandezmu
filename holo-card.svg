@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="300" viewBox="0 0 860 300" role="img" aria-label="Carlos Hernández — Diseño · UX/UI · Contenido · Marketing digital">
+  <style>
+    .t{font-family:'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif}
+    .name{font-size:38px;font-weight:800;fill:#fff;letter-spacing:-.5px}
+    .handle{font-size:15px;fill:#c9c3ff;font-family:ui-monospace,'SF Mono',Consolas,monospace}
+    .role{font-size:13px;font-weight:600;fill:#fff}
+    .meta{font-size:13px;fill:#d8d4ff}
+    .label{font-size:10px;font-weight:700;letter-spacing:2.5px;fill:#ffffff99}
+    .sheen{animation:sweep 5s ease-in-out infinite}
+    @keyframes sweep{0%{transform:translateX(-520px)}55%,100%{transform:translateX(1100px)}}
+    .float{animation:float 6s ease-in-out infinite}
+    @keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-6px)}}
+    .blink{animation:blink 1.1s steps(1) infinite}
+    @keyframes blink{50%{opacity:0}}
+    .orb{animation:spin 18s linear infinite;transform-origin:735px 150px}
+    @keyframes spin{to{transform:rotate(360deg)}}
+  </style>
+  <defs>
+    <linearGradient id="holo" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ff6ec7"><animate attributeName="stop-color" values="#ff6ec7;#7afcff;#a78bfa;#ffd36e;#ff6ec7" dur="8s" repeatCount="indefinite"/></stop>
+      <stop offset=".5" stop-color="#7afcff"><animate attributeName="stop-color" values="#7afcff;#a78bfa;#ffd36e;#ff6ec7;#7afcff" dur="8s" repeatCount="indefinite"/></stop>
+      <stop offset="1" stop-color="#a78bfa"><animate attributeName="stop-color" values="#a78bfa;#ffd36e;#ff6ec7;#7afcff;#a78bfa" dur="8s" repeatCount="indefinite"/></stop>
+    </linearGradient>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#140f2e"/><stop offset=".6" stop-color="#1c1240"/><stop offset="1" stop-color="#0b1a33"/>
+    </linearGradient>
+    <linearGradient id="shine" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".22"/><stop offset="1" stop-color="#fff" stop-opacity="0"/>
+    </linearGradient>
+    <pattern id="grid" width="22" height="22" patternUnits="userSpaceOnUse">
+      <path d="M22 0H0V22" fill="none" stroke="#ffffff" stroke-opacity=".05"/>
+    </pattern>
+    <clipPath id="card"><rect x="10" y="10" width="840" height="280" rx="22"/></clipPath>
+  </defs>
+
+  <g class="float">
+    <!-- borde holográfico -->
+    <rect x="8" y="8" width="844" height="284" rx="24" fill="url(#holo)"/>
+    <g clip-path="url(#card)">
+      <rect x="10" y="10" width="840" height="280" fill="url(#bg)"/>
+      <rect x="10" y="10" width="840" height="280" fill="url(#grid)"/>
+      <rect x="10" y="10" width="840" height="280" fill="url(#holo)" opacity=".10"/>
+
+      <!-- orbe decorativo -->
+      <g class="orb" opacity=".9">
+        <circle cx="735" cy="150" r="92" fill="none" stroke="url(#holo)" stroke-width="2" stroke-dasharray="4 10"/>
+        <circle cx="735" cy="150" r="64" fill="none" stroke="url(#holo)" stroke-width="1.5" opacity=".6"/>
+        <circle cx="827" cy="150" r="6" fill="#7afcff"/>
+      </g>
+      <circle cx="735" cy="150" r="44" fill="url(#holo)" opacity=".85"/>
+      <text x="735" y="162" text-anchor="middle" class="t" style="font-size:34px;font-weight:800;fill:#140f2e">CH</text>
+
+      <!-- textos -->
+      <text x="48" y="58" class="t label">PLAYER CARD · LVL 2026</text>
+      <text x="48" y="104" class="t name">Carlos Hernández</text>
+      <text x="48" y="132" class="t handle">@chernandezmu<tspan class="blink" fill="#7afcff">▌</tspan></text>
+
+      <!-- chips de roles -->
+      <g class="t role">
+        <rect x="48" y="156" width="88" height="28" rx="14" fill="#ff6ec733" stroke="#ff6ec7"/><text x="92" y="175" text-anchor="middle">Diseño</text>
+        <rect x="146" y="156" width="138" height="28" rx="14" fill="#7afcff26" stroke="#7afcff"/><text x="215" y="175" text-anchor="middle">UX/UI · Código</text>
+        <rect x="294" y="156" width="98" height="28" rx="14" fill="#a78bfa33" stroke="#a78bfa"/><text x="343" y="175" text-anchor="middle">Contenido</text>
+        <rect x="402" y="156" width="152" height="28" rx="14" fill="#ffd36e26" stroke="#ffd36e"/><text x="478" y="175" text-anchor="middle">Marketing digital</text>
+      </g>
+
+      <line x1="48" y1="208" x2="580" y2="208" stroke="url(#holo)" stroke-opacity=".5"/>
+      <text x="48" y="236" class="t meta">🎓 Universidad El Bosque   ·   🌎 Bogotá, Colombia   ·   🗣️ ES / EN B2</text>
+      <text x="48" y="262" class="t meta">🧩 Creador de <tspan fill="#7afcff" font-weight="700">Achievements for VS Code</tspan></text>
+
+      <!-- brillo que barre la tarjeta -->
+      <g transform="skewX(-20)"><rect class="sheen" x="0" y="0" width="260" height="300" fill="url(#shine)"/></g>
+    </g>
+  </g>
+</svg>
