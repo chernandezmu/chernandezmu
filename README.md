@@ -1,35 +1,36 @@
-<a href="https://chernandez.vercel.app"><img src="./hero.svg" alt="Carlos Hernández — desarrollo · diseño · contenido · marketing. Bogotá, CO." width="100%"/></a>
+<a href="https://chernandez.vercel.app"><img src="./assets/hero.svg" alt="Carlos Hernández — desarrollo · diseño · contenido · marketing. Bogotá, CO." width="100%"/></a>
 
-<a href="https://chernandez.vercel.app"><img src="./stats.svg" alt="04+ años creando · 16 casos publicados · B2 inglés certificado" width="100%"/></a>
+<img src="./assets/stats.svg" alt="04+ años creando · 16 casos publicados · B2 inglés certificado" width="100%"/>
 
-### `00 ·` Sobre mí
+<img src="./assets/about.svg" alt="Sobre mí: desarrollo, diseño y cuento historias con contenido. Bogotá, CO · Universidad El Bosque · ES/EN B2." width="100%"/>
 
-Desarrollo, diseño y cuento historias con contenido. Estudio en la **Universidad El Bosque** y trabajo desde **Bogotá, CO**.
+<a href="https://chernandez.vercel.app"><img src="./assets/projects.svg" alt="Proyectos: Achievements for VS Code, Junto, Platify, Hardcore Studio." width="100%"/></a>
 
-```txt
-● disponible        // desarrollo · diseño · contenido · marketing
-```
-
-### `01 /` Proyectos
-
-| | |
-|---|---|
-| **Achievements for VS Code** | Extensión que desbloquea logros mientras programas · [Marketplace ↗](https://marketplace.visualstudio.com/search?term=HardC0reJerry&target=VSCode) |
-| **Hardcore Studio** | Scripts para FiveM |
-| **Portafolio** | 16 casos publicados · [chernandez.vercel.app ↗](https://chernandez.vercel.app) |
-
-### `02 /` Stack
-
-<img src="https://skillicons.dev/icons?i=figma,html,css,js,ts,react,nextjs,vscode,lua,git,github,vercel&perline=12&theme=dark" alt="Stack"/>
-
-### `03 /` Actividad
-
-<p>
-  <img height="160" src="https://github-readme-stats.vercel.app/api?username=chernandezmu&show_icons=true&hide_border=true&bg_color=101113&title_color=ff2b2b&icon_color=ff2b2b&text_color=ecebe7&ring_color=ff2b2b" alt="Stats de GitHub"/>
-  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=chernandezmu&layout=compact&hide_border=true&bg_color=101113&title_color=ff2b2b&text_color=ecebe7" alt="Lenguajes"/>
+<p align="right">
+  <a href="https://marketplace.visualstudio.com/search?term=HardC0reJerry&target=VSCode"><code>01 · achievements ↗</code></a>&nbsp;
+  <a href="https://chernandezmu.github.io/proyecto_junto/"><code>02 · junto ↗</code></a>&nbsp;
+  <a href="https://platify-theta.vercel.app"><code>03 · platify ↗</code></a>&nbsp;
+  <a href="https://hardcorestudio.tebex.io"><code>04 · hardcore studio ↗</code></a>
 </p>
 
-<a href="https://linkedin.com/in/chernandezmu"><img src="./contact.svg" alt="Hablemos, ya." width="100%"/></a>
+<img src="./assets/stack.svg" alt="Stack: TypeScript, JavaScript, React, Next.js, Expo, Lua, SQL, Git, Figma, HTML, CSS, Premiere, ffmpeg, Python." width="100%"/>
+
+<img src="./assets/activity.svg" alt="Actividad en GitHub" width="100%"/>
+
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=chernandezmu&show_icons=true&hide_border=true&border_radius=14&bg_color=101113&title_color=ff2b2b&icon_color=ff2b2b&text_color=ecebe7&ring_color=ff2b2b&custom_title=commits%20%C2%B7%20prs%20%C2%B7%20estrellas" alt="Stats de GitHub"/>
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=chernandezmu&layout=compact&hide_border=true&border_radius=14&bg_color=101113&title_color=ff2b2b&text_color=ecebe7&custom_title=lenguajes" alt="Lenguajes"/>
+</p>
+
+<p align="center">
+  <img width="100%" src="https://streak-stats.demolab.com?user=chernandezmu&hide_border=true&border_radius=14&background=101113&stroke=ffffff1a&ring=ff2b2b&fire=ff2b2b&currStreakNum=ecebe7&sideNums=ecebe7&currStreakLabel=ff2b2b&sideLabels=ecebe79e&dates=ecebe76b&locale=es" alt="Racha de contribuciones"/>
+</p>
+
+<p align="center">
+  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=chernandezmu&bg_color=101113&color=ecebe79e&line=ff2b2b&point=ecebe7&area=true&area_color=ff2b2b&hide_border=true&radius=14&title_color=ecebe7&custom_title=contribuciones%20%C2%B7%20%C3%BAltimos%2030%20d%C3%ADas" alt="Gráfica de contribuciones"/>
+</p>
+
+<a href="https://linkedin.com/in/chernandezmu"><img src="./assets/contact.svg" alt="Hablemos, ya." width="100%"/></a>
 
 <p>
   <a href="https://chernandez.vercel.app"><img src="https://img.shields.io/badge/portafolio-101113?style=flat-square&logo=vercel&logoColor=ecebe7" alt="Portafolio"/></a>
